@@ -462,6 +462,13 @@ echo "alias go-secdump='$INTERNALS_DIR/go-secdump'" >> ~/.zshrc
 echo "go-secdump --host \$IP --user \$USER --pass \$PASS --local" >> ~/.zsh_history
 echo "go-secdump --host \$IP --user \$USER --pass \$PASS --local --sam --lsa --dcc2" >> ~/.zsh_history
 
+# Gobypass403
+cd $WEB_DIR
+wget https://github.com/slicingmelon/gobypass403/releases/download/v0.8.8-2/gobypass403_0.8.8-2_linux_amd64
+mv gobypass403_0.8.8-2_linux_amd64 gobypass403
+echo "alias gobypass403='$WEB_DIR/gobypass403'" >> ~/.zshrc
+echo "gobypass403 -u https://YOURTARGET/admin -mc 200" >> ~/.zsh_history
+
 # GoMapEnum
 cd $RECON_DIR
 wget https://github.com/nodauf/GoMapEnum/releases/download/v1.1.0/GoMapEnum_1.1.0_linux_amd64.tar.gz
