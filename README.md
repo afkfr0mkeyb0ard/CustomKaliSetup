@@ -67,6 +67,7 @@ Gitleaks
 Gmapsapiscanner
 GMSADumper
 Go-secdump
+Gobypass403
 GoMapEnum
 GoRedOps
 Gowitness
