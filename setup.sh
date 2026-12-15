@@ -864,6 +864,13 @@ echo "ntlm_theft -g all -s \$KALI-IP -f test" >> ~/.zsh_history
 cd $INTERNALS_DIR
 git clone https://github.com/evilmog/ntlmv1-multi.git
 
+# Nuclei
+cd $WEB_DIR
+wget https://github.com/projectdiscovery/nuclei/releases/download/v3.11.1/nuclei_3.11.1_linux_amd64.zip
+unzip nuclei_3.11.1_linux_amd64.zip nuclei
+echo "alias nuclei='$WEB_DIR/nuclei'" >> ~/.zshrc
+echo "nuclei -u https://exemple.com -t template.yaml" >> ~/.zsh_history
+
 # O365enum
 cd $RECON_DIR
 git clone https://github.com/gremwell/o365enum.git
