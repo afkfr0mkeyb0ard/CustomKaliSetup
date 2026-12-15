@@ -121,6 +121,7 @@ NTLMRecon
 Ntlmscan
 NTLMv1-multi
 Ntlm_theft
+Nuclei
 O365enum
 O365recon
 O365spray
