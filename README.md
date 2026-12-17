@@ -55,6 +55,7 @@ Evil-winrm
 ExetoDll
 ExtractBitlockerKeys
 EyeWitness
+Feroxbuster
 Ffuf
 FinalRecon
 FindADCS
