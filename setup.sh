@@ -370,6 +370,13 @@ deactivate
 echo "alias EyeWitness='$RECON_DIR/EyeWitness/Python/bin/python3 $RECON_DIR/EyeWitness/Python/EyeWitness.py'" >> ~/.zshrc
 echo "EyeWitness -f urls.txt --web" >> ~/.zsh_history
 
+# Feroxbuster
+cd $WEB_DIR
+wget https://github.com/epi052/feroxbuster/releases/download/v2.14.0/x86_64-linux-feroxbuster.zip
+unzip x86_64-linux-feroxbuster.zip feroxbuster
+echo "alias feroxbuster='$WEB_DIR/feroxbuster'" >> ~/.zshrc
+echo "feroxbuster -u https://example.com -H \"User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0\" -w \"/home/kali/web/PayloadEverything/Web/Discovery/Top_201k_paths.txt\" -n -x php,html,txt -C 400,404 -o resultats.txt --proxy http://127.0.0.1:8080 -k --rate-limit 10 -t 5" >> ~/.zsh_history
+
 # Ffuf
 cd $WEB_DIR
 wget https://github.com/ffuf/ffuf/releases/download/v2.1.0/ffuf_2.1.0_linux_amd64.tar.gz -O ffuf.tar.gz
